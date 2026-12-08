@@ -1,6 +1,6 @@
 {
   "name": "awesome-git-stats",
-  "version": "1.16.0",
+  "version": "1.16.1",
   "description": "Beautiful, themeable GitHub star cards for your profile README — just drop in a link.",
   "type": "module",
   "main": "src/index.js",
@@ -49,9 +49,9 @@
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
-    "eslint": "^10.15.0",
-    "globals": "^17.14.0",
-    "prettier": "^3.10.1"
+    "eslint": "^10.16.0",
+    "globals": "^17.15.0",
+    "prettier": "^3.10.2"
   },
   "overrides": {
     "minimatch": "^11.0.1"
