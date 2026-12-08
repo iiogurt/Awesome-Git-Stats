@@ -7,9 +7,14 @@ name: Auto-merge
 #
 # Dependabot pull requests auto-merge only for patch and minor updates;
 # major updates wait for a review.
+#
+# A plain pull_request trigger, as GitHub recommends for Dependabot: GitHub
+# blocks pull_request_target on public repositories by default. Pull requests
+# from forks never pass the `if` below, so they get neither write access nor
+# secrets.
 
 on:
-  pull_request_target:
+  pull_request:
     types: [opened, reopened, ready_for_review, synchronize]
 
 permissions:
